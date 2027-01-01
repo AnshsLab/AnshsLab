@@ -1,6 +1,6 @@
 {
   "login": "AnshsLab",
-  "through": "2026-12-31",
+  "through": "2027-01-01",
   "source": "GitHub public commit contributions",
   "years": [
     {
@@ -97,6 +97,27 @@
           "repositories": {
             "AnshsLab/AnshsLab": 19
           }
+        }
+      }
+    },
+    {
+      "year": 2027,
+      "seasons": {
+        "winter": {
+          "commits": 0,
+          "repositories": {}
+        },
+        "spring": {
+          "commits": 0,
+          "repositories": {}
+        },
+        "summer": {
+          "commits": 0,
+          "repositories": {}
+        },
+        "autumn": {
+          "commits": 0,
+          "repositories": {}
         }
       }
     }
